@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="page-404">
+  <h1 class="error-code">404</h1>
+  <p>This page doesn't exist (or moved).</p>
+  <div class="links-404">
+    <a href="{{ "" | relURL }}">← home</a>
+    <a href="{{ "posts/" | relURL }}">all posts</a>
+    <a href="{{ "archive/" | relURL }}">archive</a>
+    <a href="{{ "tags/" | relURL }}">tags</a>
+  </div>
+</div>
+{{ end }}
