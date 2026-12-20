@@ -14,7 +14,7 @@
       {{ with .Description }}<p class="post-description">{{ . }}</p>{{ end }}
       {{ with .Params.tags }}
       <div class="post-tags">
-        {{ range first 5 . }}<a href="{{ "/tags/" | relURL }}{{ . | urlize }}" class="post-tag">#{{ . }}</a>{{ end }}
+        {{ range first 5 . }}<a href="{{ "tags/" | relURL }}{{ . | urlize }}" class="post-tag">#{{ . }}</a>{{ end }}
       </div>
       {{ end }}
     </article>

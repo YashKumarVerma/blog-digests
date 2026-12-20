@@ -14,7 +14,7 @@
     {{ with .Description }}<p class="post-description">{{ . }}</p>{{ end }}
     {{ with .Params.tags }}
     <div class="post-tags">
-      {{ range . }}<a href="{{ "/tags/" | relURL }}{{ . | urlize }}" class="post-tag">#{{ . }}</a>{{ end }}
+      {{ range . }}<a href="{{ "tags/" | relURL }}{{ . | urlize }}" class="post-tag">#{{ . }}</a>{{ end }}
     </div>
     {{ end }}
     <hr>
@@ -26,7 +26,7 @@
       {{- $tagSlug := $tag | urlize -}}
       {{- $isActive := and $isTermPage (eq $tag $currentTagLower) -}}
       <span>
-        <a href="{{ "/tags/" | relURL }}{{ $tagSlug }}"{{ if $isActive }} class="active"{{ end }}>#{{ $tag }}</a>
+        <a href="{{ "tags/" | relURL }}{{ $tagSlug }}"{{ if $isActive }} class="active"{{ end }}>#{{ $tag }}</a>
       </span>
     {{ end }}
   </div>

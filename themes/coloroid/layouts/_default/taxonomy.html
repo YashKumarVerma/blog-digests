@@ -21,14 +21,14 @@
         {{ with .Description }}<p class="post-description">{{ . }}</p>{{ end }}
         {{ with .Params.tags }}
           <div class="post-tags">
-            {{ range . }}<a href="{{ "/tags/" | relURL }}{{ . | urlize }}" class="post-tag">#{{ . }}</a>{{ end }}
+            {{ range . }}<a href="{{ "tags/" | relURL }}{{ . | urlize }}" class="post-tag">#{{ . }}</a>{{ end }}
           </div>
         {{ end }}
       </article>
     {{ end }}
     <hr>
     <p>
-      <a href="{{ "/archive/" | relURL }}#tags">← all tags</a>
+      <a href="{{ "archive/" | relURL }}#tags">← all tags</a>
     </p>
   {{- else -}}
     {{- /* Taxonomy parent page (e.g., /tags/) — show the tag cloud. */ -}}
