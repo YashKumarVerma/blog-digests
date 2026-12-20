@@ -6,8 +6,6 @@ tags = ['thinking', 'problem-solving']
 theme = "cornflower"
 +++
 
-> These are not my original writings. This is content I liked and want to share again.
-
 Most people solve problems by copying. They look at how others have handled the same problem and do roughly the same thing. For most everyday problems this works well, and it saves a lot of time.
 
 It stops working when a problem is hard, new or stuck. When you copy someone's answer, you also copy every assumption that went into it, including the wrong ones. First principles thinking is the habit of breaking a problem down to the few things you know are true, and building your answer up from there instead.

@@ -9,6 +9,7 @@
 <hr />
 {{ with site.Params.repo }}Spotted a mistake? <a href="{{ . }}">Open a PR</a>.{{ end }}
 {{ end }}
+<p>These are not my original writings. This is content I liked and want to share again.</p>
 <p>
     {{ with getenv "GITHUB_SHA" }}{{ with site.Params.repo }}<a href="{{ . }}/commit/{{ getenv "GITHUB_SHA" }}">{{ slicestr (getenv "GITHUB_SHA") 0 7 }}</a> |{{ end }}{{ end }}
     {{ site.Copyright | safeHTML }}
